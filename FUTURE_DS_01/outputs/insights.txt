@@ -1,0 +1,24 @@
+
+TASK 1: BUSINESS SALES PERFORMANCE ANALYTICS
+
+KPI SUMMARY:-
+
+Total Sales:2297200.86
+Total Profit:286397.02
+Total Orders:9994
+Average Sales per Order:229.86
+
+KEY INSIGHTS:-
+
+1. Highest sales category:Technology
+2. Best performing region:West
+3. Top-selling product:Canon imageCLASS 2200 Advanced Copier
+4. Most profitable category:Technology
+
+RECOMMENDATIONS:-
+
+1. Focus more marketing on the best-performing region.
+2. Promote the top-selling products through offers or bundles.
+3. Improve low-performing regions using targeted campaigns.
+4. Use profit analysis along with sales before making decisions.
+5. Keep better stock planning for the highest sales category.
